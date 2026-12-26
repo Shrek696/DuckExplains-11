@@ -1,0 +1,108 @@
+![DuckExplains: Programming for TikTok brains](assets/readme/banner.svg)
+
+## 👉 [Start here](https://shrek696.github.io/DuckExplains-11/)
+
+Tap. Swipe. Each lesson takes about 30 seconds.
+
+## What is this?
+
+Five tiny lessons about programming.
+Variables, functions, loops, if statements and arrays.
+No long texts. You tap, and the duck shows you.
+
+## Who is it for?
+
+- You want to learn programming
+- You see code and understand nothing
+- Your AI writes code you cannot explain
+- You hate reading long tutorials
+
+Already a pro? Send it to a friend who isn't.
+
+## Why?
+
+Programming words can sound harder than they are.
+A simple picture can make them easier to understand.
+So I make these lessons to learn and share.
+AI helps me build them.
+If they help you too, use them. They're free.
+
+## How it works
+
+| 1. Tap | 2. See what happens | 3. Get it |
+|---|---|---|
+| ![A closed box with the label money](assets/readme/step1.png) | ![The box is open, and a duck and a coin pop up](assets/readme/step2.png) | ![Variable = a name for a value](assets/readme/step3.png) |
+
+## Don't want to click? Here's the short version
+
+**Variable** = a name for a value
+
+![A duck and ten coins in a box called money, below the code let money = 10](assets/readme/variable.png)
+
+**Function** = reusable code for a task
+
+![A duck next to a machine with fresh fries, below the code makeFries()](assets/readme/function.png)
+
+**Loop** = repeat an instruction
+
+![A duck below the count 5/5, after five jumps](assets/readme/loop.png)
+
+**If statement** = choose using a condition
+
+![A duck under an umbrella in the rain, below the code if (raining)](assets/readme/if.png)
+
+**Array** = an ordered list of values
+
+![A duck on three boxes: 0 has an apple, 1 has a banana and 2 has fries](assets/readme/array.png)
+
+## Works on
+
+iPhone · Android · Windows · Mac · Linux
+
+In any modern browser. Nothing to download.
+
+## Is it safe?
+
+- No account
+- No ads
+- No tracking and no cookies
+- Nothing to type in
+- 100% free
+- All the code is here, so anyone can check it
+
+## Lessons
+
+- [x] [What is a variable?](https://shrek696.github.io/DuckExplains-11/variable/)
+- [x] [What is a function?](https://shrek696.github.io/DuckExplains-11/function/)
+- [x] [What is a loop?](https://shrek696.github.io/DuckExplains-11/loop/)
+- [x] [What is an if statement?](https://shrek696.github.io/DuckExplains-11/if/)
+- [x] [What is an array?](https://shrek696.github.io/DuckExplains-11/array/)
+
+## The other parts
+
+- [Part 1](https://shrek696.github.io/DuckExplains/): repo, fork, star, README
+  and commit
+- [Part 2](https://shrek696.github.io/DuckExplains-2/): Git, download, issue,
+  branch and pull request
+- [Part 3](https://shrek696.github.io/DuckExplains-3/): open source, license,
+  clone, green squares and secrets
+- [Part 4](https://shrek696.github.io/DuckExplains-4/): Pages, Projects, push
+  and pull, conflicts and Actions
+- [Part 5](https://shrek696.github.io/DuckExplains-5/): first repo, Markdown,
+  profile, follow and safety
+- [Part 6](https://shrek696.github.io/DuckExplains-6/): terminal, localhost,
+  API, error and deploy
+- [Part 7](https://shrek696.github.io/DuckExplains-7/): HTML, CSS, JavaScript,
+  frontend, backend and databases
+- [Part 8](https://shrek696.github.io/DuckExplains-8/): AI words
+- [Part 9](https://shrek696.github.io/DuckExplains-9/): phishing, 2FA, passwords,
+  cookies and VPN
+- [Part 10](https://shrek696.github.io/DuckExplains-10/): data, KPI, dashboards,
+  SQL and misleading charts
+
+---
+
+Something wrong or hard to understand? Open an issue.
+
+Independent project. Not affiliated with GitHub or the projects it links to.
+MIT License.
