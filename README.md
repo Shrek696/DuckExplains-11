@@ -100,6 +100,7 @@ In any modern browser. Nothing to download.
 - [Part 10](https://shrek696.github.io/DuckExplains-10/): data, KPI, dashboards,
   SQL and misleading charts
 - [Part 12](https://shrek696.github.io/DuckExplains-12/): more programming basics
+- [Part 13](https://shrek696.github.io/DuckExplains-13/): how code works
 
 ---
 
