@@ -101,6 +101,7 @@ In any modern browser. Nothing to download.
   SQL and misleading charts
 - [Part 12](https://shrek696.github.io/DuckExplains-12/): more programming basics
 - [Part 13](https://shrek696.github.io/DuckExplains-13/): how code works
+- [Part 14](https://shrek696.github.io/DuckExplains-14/): how programs remember things
 
 ---
 
